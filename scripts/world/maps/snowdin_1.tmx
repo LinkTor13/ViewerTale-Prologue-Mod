@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="58" height="12" tilewidth="40" tileheight="40" infinite="0" nextlayerid="20" nextobjectid="296">
+<map version="1.11" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="58" height="12" tilewidth="40" tileheight="40" infinite="0" nextlayerid="20" nextobjectid="296">
  <editorsettings>
   <export target="snowdin_1.lua" format="lua"/>
  </editorsettings>
@@ -278,14 +278,14 @@
     <property name="marker" value="fall"/>
    </properties>
   </object>
-  <object id="60" name="transition" x="160.292" y="46.9167" width="543.25" height="12.8333">
+  <object id="60" name="transition" x="117.292" y="46.9167" width="586.25" height="12.8333">
    <properties>
     <property name="facing" value="down"/>
     <property name="map" value="chambre"/>
     <property name="marker" value="fall"/>
    </properties>
   </object>
-  <object id="245" name="icearea" x="174" y="96" width="14.6667" height="285.333" visible="0"/>
+  <object id="245" name="icearea" x="174" y="84" width="14.6667" height="313.833"/>
   <object id="246" name="icearea" x="181.333" y="176.667" width="80" height="164" visible="0"/>
   <object id="247" name="icearea" x="190.667" y="176" width="150.667" height="50.6667" visible="0"/>
   <object id="248" name="icearea" x="254" y="94" width="12" height="286.667" visible="0"/>
@@ -294,11 +294,11 @@
   <object id="252" name="icearea" x="262" y="334" width="236.667" height="46.6667" visible="0"/>
   <object id="253" name="icearea" x="334.667" y="172" width="12" height="186.667" visible="0"/>
   <object id="254" name="icearea" x="342" y="288" width="88" height="65.3333" visible="0"/>
-  <object id="255" name="icearea" x="411.333" y="171.333" width="73.1667" height="96.6667" visible="0"/>
-  <object id="257" name="icearea" x="493.382" y="125.5" width="83.4028" height="223.5" visible="0"/>
-  <object id="258" name="icearea" x="577.5" y="250" width="90" height="136" visible="0"/>
-  <object id="260" name="icearea" x="572.667" y="91.3333" width="95.3333" height="90" visible="0"/>
-  <object id="262" name="icearea" x="646.667" y="176.667" width="20.3333" height="91.3333" visible="0"/>
+  <object id="255" name="icearea" x="411.333" y="171.333" width="73.1667" height="96.6667"/>
+  <object id="257" name="icearea" x="493.382" y="125.5" width="83.4028" height="223.5"/>
+  <object id="258" name="icearea" x="577.5" y="250" width="90" height="136"/>
+  <object id="260" name="icearea" x="572.667" y="91.3333" width="95.3333" height="90"/>
+  <object id="262" name="icearea" x="646.667" y="176.667" width="20.3333" height="91.3333"/>
   <object id="264" name="icearea" x="813.5" y="199.5" width="943.955" height="40"/>
   <object id="268" name="forcefield" x="795.455" y="145.758" width="44" height="149.333">
    <properties>
@@ -312,13 +312,13 @@
     <property name="visible" type="bool" value="true"/>
    </properties>
   </object>
-  <object id="274" name="npc" x="2230" y="96" width="40" height="40" visible="0">
+  <object id="274" name="npc" x="2230" y="96" width="40" height="40">
    <properties>
     <property name="actor" value="screen"/>
-    <property name="text1" value="[voice:gaster_1]* [color:green]ENTRY 16"/>
-    <property name="text2" value="[voice:gaster_3]* [color:green]Since I found myself here, I have been able to study our world from a new angle."/>
-    <property name="text3" value="[voice:gaster_1]* [color:green]The multitude of timelines reveals the possibilities that our world could have taken."/>
-    <property name="text4" value="[voice:gaster_4]* [color:green]I never would have thought I’d see the [color:white]Princess [color:green]be, at times, a Prince—or both, or neither."/>
+    <property name="text1" value="[voice:gaster_1]* [color:green]ENTRY 106"/>
+    <property name="text2" value="[voice:gaster_3]* [color:red]The Anomaly [color:green]manipulates not only space, but also time.Our past seems to be becoming uncertain"/>
+    <property name="text3" value="[voice:gaster_1]* [color:green]particularly between the death of the Princess and the arrival of the 8th human."/>
+    <property name="text4" value="[voice:gaster_4]* [color:green]Who fell first—the human of [color:blue]Integrity[color:green], or the one of [color:yellow]Justice[color:green]?"/>
    </properties>
   </object>
   <object id="292" name="npc" x="2003.83" y="119.25" width="40" height="40">
@@ -344,7 +344,7 @@ Are they safe?</property>
   </object>
   <object id="48" x="-6.5" y="165.25" width="59.75" height="32.5"/>
   <object id="49" x="3.5" y="77" width="68.5" height="90"/>
-  <object id="50" x="59.5" y="74" width="90.5" height="6.5"/>
+  <object id="50" x="59.5" y="74" width="76" height="6.5"/>
   <object id="52" x="70" y="97.8182">
    <polygon points="0,0 11.2727,-22.1818 -4.72727,-20.3636"/>
   </object>

@@ -1,7 +1,7 @@
 return {
-  version = "1.10",
+  version = "1.11",
   luaversion = "5.1",
-  tiledversion = "1.12.2",
+  tiledversion = "1.11.0",
   class = "",
   orientation = "orthogonal",
   renderorder = "right-down",
@@ -18,8 +18,7 @@ return {
     {
       name = "Snowdin",
       firstgid = 1,
-      filename = "../tilesets/Snowdin.tsx",
-      exportfilename = "../tilesets/Snowdin.lua"
+      filename = "../tilesets/Snowdin.tsx"
     }
   },
   layers = {
@@ -271,7 +270,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "snowdin_1:puzzle",
@@ -292,7 +290,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "snowdin_1:puzzle",
@@ -313,7 +310,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "snowdin_1:puzzle",
@@ -334,7 +330,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "snowdin_1:puzzle",
@@ -355,7 +350,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "snowdin_1:puzzle",
@@ -376,7 +370,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "snowdin_1:puzzle",
@@ -397,7 +390,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "snowdin_1:puzzle",
@@ -418,7 +410,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "snowdin_1:puzzle",
@@ -439,7 +430,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "snowdin_1:puzzle",
@@ -460,7 +450,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "snowdin_1:puzzle",
@@ -481,7 +470,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "snowdin_1:puzzle",
@@ -502,7 +490,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "snowdin_1:puzzle",
@@ -523,7 +510,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "snowdin_1:puzzle",
@@ -544,7 +530,6 @@ return {
           width = 96.25,
           height = 12,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["facing"] = "up",
@@ -562,7 +547,6 @@ return {
           width = 523.5,
           height = 12.25,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["facing"] = "down",
@@ -580,7 +564,6 @@ return {
           width = 15.25,
           height = 174.667,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["facing"] = "down",
@@ -598,7 +581,6 @@ return {
           width = 15.25,
           height = 147.25,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["facing"] = "down",
@@ -611,12 +593,11 @@ return {
           name = "transition",
           type = "",
           shape = "rectangle",
-          x = 160.292,
+          x = 117.292,
           y = 46.9167,
-          width = 543.25,
+          width = 586.25,
           height = 12.8333,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["facing"] = "down",
@@ -630,12 +611,11 @@ return {
           type = "",
           shape = "rectangle",
           x = 174,
-          y = 96,
+          y = 84,
           width = 14.6667,
-          height = 285.333,
+          height = 313.833,
           rotation = 0,
-          opacity = 1,
-          visible = false,
+          visible = true,
           properties = {}
         },
         {
@@ -648,7 +628,6 @@ return {
           width = 80,
           height = 164,
           rotation = 0,
-          opacity = 1,
           visible = false,
           properties = {}
         },
@@ -662,7 +641,6 @@ return {
           width = 150.667,
           height = 50.6667,
           rotation = 0,
-          opacity = 1,
           visible = false,
           properties = {}
         },
@@ -676,7 +654,6 @@ return {
           width = 12,
           height = 286.667,
           rotation = 0,
-          opacity = 1,
           visible = false,
           properties = {}
         },
@@ -690,7 +667,6 @@ return {
           width = 247,
           height = 30,
           rotation = 0,
-          opacity = 1,
           visible = false,
           properties = {}
         },
@@ -704,7 +680,6 @@ return {
           width = 96,
           height = 94.6667,
           rotation = 0,
-          opacity = 1,
           visible = false,
           properties = {}
         },
@@ -718,7 +693,6 @@ return {
           width = 236.667,
           height = 46.6667,
           rotation = 0,
-          opacity = 1,
           visible = false,
           properties = {}
         },
@@ -732,7 +706,6 @@ return {
           width = 12,
           height = 186.667,
           rotation = 0,
-          opacity = 1,
           visible = false,
           properties = {}
         },
@@ -746,7 +719,6 @@ return {
           width = 88,
           height = 65.3333,
           rotation = 0,
-          opacity = 1,
           visible = false,
           properties = {}
         },
@@ -760,8 +732,7 @@ return {
           width = 73.1667,
           height = 96.6667,
           rotation = 0,
-          opacity = 1,
-          visible = false,
+          visible = true,
           properties = {}
         },
         {
@@ -774,8 +745,7 @@ return {
           width = 83.4028,
           height = 223.5,
           rotation = 0,
-          opacity = 1,
-          visible = false,
+          visible = true,
           properties = {}
         },
         {
@@ -788,8 +758,7 @@ return {
           width = 90,
           height = 136,
           rotation = 0,
-          opacity = 1,
-          visible = false,
+          visible = true,
           properties = {}
         },
         {
@@ -802,8 +771,7 @@ return {
           width = 95.3333,
           height = 90,
           rotation = 0,
-          opacity = 1,
-          visible = false,
+          visible = true,
           properties = {}
         },
         {
@@ -816,8 +784,7 @@ return {
           width = 20.3333,
           height = 91.3333,
           rotation = 0,
-          opacity = 1,
-          visible = false,
+          visible = true,
           properties = {}
         },
         {
@@ -830,7 +797,6 @@ return {
           width = 943.955,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -844,7 +810,6 @@ return {
           width = 44,
           height = 149.333,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "!snowdin_1:puzzle",
@@ -861,7 +826,6 @@ return {
           width = 44,
           height = 149.333,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["flag"] = "!snowdin_1:puzzle",
@@ -878,14 +842,13 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["actor"] = "screen",
-            ["text1"] = "[voice:gaster_1]* [color:green]ENTRY 16",
-            ["text2"] = "[voice:gaster_3]* [color:green]Since I found myself here, I have been able to study our world from a new angle.",
-            ["text3"] = "[voice:gaster_1]* [color:green]The multitude of timelines reveals the possibilities that our world could have taken.",
-            ["text4"] = "[voice:gaster_4]* [color:green]I never would have thought I’d see the [color:white]Princess [color:green]be, at times, a Prince—or both, or neither."
+            ["text1"] = "[voice:gaster_1]* [color:green]ENTRY 106",
+            ["text2"] = "[voice:gaster_3]* [color:red]The Anomaly [color:green]manipulates not only space, but also time.Our past seems to be becoming uncertain",
+            ["text3"] = "[voice:gaster_1]* [color:green]particularly between the death of the Princess and the arrival of the 8th human.",
+            ["text4"] = "[voice:gaster_4]* [color:green]Who fell first—the human of [color:blue]Integrity[color:green], or the one of [color:yellow]Justice[color:green]?"
           }
         },
         {
@@ -898,7 +861,6 @@ return {
           width = 40,
           height = 40,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["actor"] = "gonerkid",
@@ -915,7 +877,6 @@ return {
           width = 20,
           height = 100,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {
             ["facing"] = "left",
@@ -949,7 +910,6 @@ return {
           width = 11.25,
           height = 194.167,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -963,7 +923,6 @@ return {
           width = 61.3333,
           height = 42.6667,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -977,7 +936,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           polygon = {
             { x = 0, y = 0 },
@@ -996,7 +954,6 @@ return {
           width = 59.75,
           height = 32.5,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1010,7 +967,6 @@ return {
           width = 68.5,
           height = 90,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1021,10 +977,9 @@ return {
           shape = "rectangle",
           x = 59.5,
           y = 74,
-          width = 90.5,
+          width = 76,
           height = 6.5,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1038,7 +993,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           polygon = {
             { x = 0, y = 0 },
@@ -1057,7 +1011,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           polygon = {
             { x = 0, y = 0 },
@@ -1076,7 +1029,6 @@ return {
           width = 17.6364,
           height = 24.9091,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1090,7 +1042,6 @@ return {
           width = 551.212,
           height = 23.5,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1104,7 +1055,6 @@ return {
           width = 21.6667,
           height = 172.667,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1118,7 +1068,6 @@ return {
           width = 20,
           height = 151.125,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1132,7 +1081,6 @@ return {
           width = 557.091,
           height = 21.8182,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1146,7 +1094,6 @@ return {
           width = 2.25,
           height = 78.5,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1160,7 +1107,6 @@ return {
           width = 1083.83,
           height = 31.8333,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1174,7 +1120,6 @@ return {
           width = 1068.5,
           height = 34,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1188,7 +1133,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           polygon = {
             { x = 0, y = 0 },
@@ -1209,7 +1153,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           polygon = {
             { x = 0, y = 0 },
@@ -1231,7 +1174,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           polygon = {
             { x = 0, y = 0 },
@@ -1258,7 +1200,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           polygon = {
             { x = 0, y = 0 },
@@ -1290,7 +1231,6 @@ return {
           width = 359,
           height = 69,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1304,7 +1244,6 @@ return {
           width = 159.333,
           height = 74.6667,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1318,7 +1257,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           polygon = {
             { x = 0, y = 0 },
@@ -1337,7 +1275,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           polygon = {
             { x = 0, y = 0 },
@@ -1358,7 +1295,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           polygon = {
             { x = 0, y = 0 },
@@ -1379,7 +1315,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           polygon = {
             { x = 0, y = 0 },
@@ -1416,7 +1351,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1430,7 +1364,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         },
@@ -1444,7 +1377,6 @@ return {
           width = 0,
           height = 0,
           rotation = 0,
-          opacity = 1,
           visible = true,
           properties = {}
         }

@@ -29,7 +29,7 @@ function actor:init()
 
     -- Animations
     self.animations = {
-        ["screengreen"] = {"screengreen", 0.25, true},
+        ["screengreen"] = {"screengreen", 0.15, true},
     }
 
     -- Sprite offsets

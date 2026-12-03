@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="15" height="13" tilewidth="40" tileheight="40" infinite="0" nextlayerid="8" nextobjectid="42">
+<map version="1.11" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="15" height="13" tilewidth="40" tileheight="40" infinite="0" nextlayerid="8" nextobjectid="42">
  <editorsettings>
   <export target="ruin_1.lua" format="lua"/>
  </editorsettings>
@@ -118,7 +118,7 @@
 [voice:gaster_6][color:white]* [color:green]But to what end?</property>
    </properties>
   </object>
-  <object id="25" name="cameratarget" x="-3" y="0" width="603.063" height="520">
+  <object id="25" name="cameratarget" x="0" y="0" width="598.063" height="521">
    <properties>
     <property name="lockx" type="bool" value="false"/>
     <property name="locky" type="bool" value="true"/>
@@ -145,7 +145,7 @@
   <object id="12" x="480" y="240" width="42" height="40"/>
   <object id="13" x="40" y="160" width="160" height="40"/>
   <object id="14" x="30.3333" y="199.938" width="49.5" height="40"/>
-  <object id="15" x="-62.4457" y="219.891" width="102.5" height="257"/>
+  <object id="15" x="12.5543" y="219.891" width="27.5" height="185"/>
   <object id="16" x="520.75" y="237.5" width="46.5" height="241"/>
   <object id="20" x="80.3333" y="440.641" width="40" height="40"/>
   <object id="21" x="139.333" y="480.333" width="100.545" height="40"/>
